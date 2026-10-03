@@ -1,0 +1,5 @@
+model,trained_on,tested_on,matches,snapshots,log_loss,auc,mean_predicted,actual_win_rate
+A: ball-state only,2008-2022,2023-2026,279,5245,0.4525,0.8899,0.4158,0.5134
+A: ball-state only,2008-2022,2025-2026,138,2572,0.4367,0.9188,0.4256,0.5649
+"C: retrained, no era flag",2008-2024,2025-2026,138,2572,0.4273,0.9185,0.4356,0.5649
+B: retrained + era flag,2008-2024,2025-2026,138,2572,0.3902,0.9186,0.4838,0.5649

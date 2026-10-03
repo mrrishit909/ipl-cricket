@@ -1,0 +1,15 @@
+{
+  "train_matches": 906,
+  "test_matches": 279,
+  "train_snapshots": 17181,
+  "test_snapshots": 5245,
+  "intercept": 0.01092497499008707,
+  "rrr": -0.17146864132529907,
+  "wkts_in_hand": 1.0578196444965298,
+  "balls_left": -0.03760043484180597,
+  "rrr_x_wkts": -0.05616196718523667,
+  "test_log_loss": 0.4525,
+  "test_auc": 0.8899,
+  "base_rate_log_loss": 0.693616211076363,
+  "train_chase_win_rate": 0.533787323205867
+}

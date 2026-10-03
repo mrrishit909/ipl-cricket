@@ -1,0 +1,13 @@
+{
+  "decided_matches": 1218,
+  "toss_winner_won": 628,
+  "toss_winner_pct": 51.55993431855501,
+  "toss_p_two_sided": 0.2890603570458824,
+  "toss_ci_low": 48.75282513561956,
+  "toss_ci_high": 54.35723466188289,
+  "chaser_won": 666,
+  "chaser_pct": 54.679802955665025,
+  "chaser_p_two_sided": 0.0011955359814807467,
+  "chaser_ci_low": 51.873792617999456,
+  "chaser_ci_high": 57.45638677450792
+}
